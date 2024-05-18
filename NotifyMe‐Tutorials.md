@@ -89,7 +89,7 @@ github: https://github.com/pppscn/SmsForwarder
     }
 }
 ```
-- The defined of items in the Params can be find in [JSON Interpretation](#json-interpretation).  
+- The definition of items in the Params can be find in [JSON Interpretation](#json-interpretation).  
 ### Method 3: Send message with Quicker  
 Download Quicker: https://getquicker.net/  
 Action for Quicker: https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
