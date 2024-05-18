@@ -63,7 +63,7 @@
 ### 方法2：短信转发器  
 github：https://github.com/pppscn/SmsForwarder  
 - 创建发送通道：选择Webhook创建发送通道。  
-- 请求方式：POST。  
+- 请求方式：`POST`  
 - Webhook Server：`https://send.notifyme-f7507.521933.xyz`  
 - 消息模板：
 ```JSON
