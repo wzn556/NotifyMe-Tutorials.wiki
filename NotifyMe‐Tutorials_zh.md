@@ -60,6 +60,34 @@
 - `browse`：网址，设置此项时，点击通知会在浏览器中打开该网址，也可以以`body`的值进行搜索。不设置或设置值为非网址时，点击通知会打开App。  
 要以body的值进行搜索，请将搜索引擎的搜索关键词设置为`search_word`。例如：`https://www.baidu.com/s?wd=search_word`  
 - `channel`：通知通道，取值为用户自定义的通道名称。未设置或取值不存在时，将使用默认通道。  
-### 方法2：使用Quicker发送通知  
+### 方法2：短信转发器  
+github：https://github.com/pppscn/SmsForwarder  
+- 创建发送通道：选择Webhook创建发送通道。  
+- 请求方式：POST。  
+- Webhook Server：`https://send.notifyme-f7507.521933.xyz`  
+- 消息模板：
+```JSON
+{
+    "data": {
+        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "ttl": 60,
+        "priority": "normal",
+        "data": {
+            "title": "[from]",
+            "body": "[msg]",
+            "group": "Messages",
+            "bigText": true,
+            "iconType": 0,
+            "smallIcon":"smallIcon_0",
+            "largeIcon":"largeIcon_0",
+            "id":"0",
+            "invisible":false,
+            "channel":"sms_channel"
+        }
+    }
+}
+```
+- 消息模板中项的定义参见[JSON数据说明](#JSON数据说明)
+### 方法3：使用Quicker发送通知  
 Quicker下载地址：https://getquicker.net/  
 Quicker动作地址：https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
