@@ -62,6 +62,34 @@ It should be noted that for Pixel or devices with AOSP, the icon used should be 
 - `browse`: URL. When it was set, clicking on the notification will open the URL in browser. You can also search the `body`. When you do not set or set the value to non-URL, clicking the notification will open the App。  
 To search with the `body`, set the keyword for the search engine to `search_word`. For example: `https://www.baidu.com/s?wd=search_word`.  
 - `channel`: The notification's small icon, The value is the name of channel which is set by user. The channel is default if not set or value does not exist.  
-### Method 2: Send message with Quicker  
+### Method 2: SmsForwarder  
+github: https://github.com/pppscn/SmsForwarder  
+- Create `Senders`: Choose `Webhook` to create `Senders`.  
+- Method: `POST`  
+- Webhook Server：`https://send.notifyme-f7507.521933.xyz`  
+- Params：
+```JSON
+{
+    "data": {
+        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "ttl": 60,
+        "priority": "normal",
+        "data": {
+            "title": "[from]",
+            "body": "[msg]",
+            "group": "Messages",
+            "bigText": true,
+            "iconType": 0,
+            "smallIcon":"smallIcon_0",
+            "largeIcon":"largeIcon_0",
+            "id":"0",
+            "invisible":false,
+            "channel":"sms_channel"
+        }
+    }
+}
+```
+- The defined of items in the Params can be find in [JSON Interpretation](#json-interpretation).  
+### Method 3: Send message with Quicker  
 Download Quicker: https://getquicker.net/  
 Action for Quicker: https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
