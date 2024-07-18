@@ -7,6 +7,8 @@ This tuotials is for NotifyMe, which is a app that can recevied notifications ba
 * Large ICONS can be set to improve the recognition of notifications.  
 * You can customize the notification channel to manage the priority, ringtone, and vibration of notifications.  
 * Can receive encrypted messages to improve the security of notifications.  
+## Download
+[![](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.wzn556.notifyme%26l%3DGoogle%2520Play%26m%3D%24version)](https://play.google.com/store/apps/details?id=com.wzn556.notifyme)
 ## How to Use
 ### Method 1: Send message in JSON format through HTTP request POST  
 - HTTP：
