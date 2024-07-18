@@ -7,6 +7,8 @@
 * 可设置大图标，提升通知辨识度。  
 * 可自定义通知通道，便于管理通知的优先级、铃声及振动等。  
 * 可接收加密消息，提升通知的安全性。  
+## 下载
+[![](https://img.shields.io/endpoint?color=green&logo=google-play&logoColor=green&url=https%3A%2F%2Fplay.cuzi.workers.dev%2Fplay%3Fi%3Dcom.wzn556.notifyme%26l%3DGoogle%2520Play%26m%3D%24version)](https://play.google.com/store/apps/details?id=com.wzn556.notifyme)
 ## 如何使用
 ### 方法1：通过http请求POST发送消息  
 - 地址
