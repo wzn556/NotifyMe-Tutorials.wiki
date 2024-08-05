@@ -53,16 +53,16 @@ This tuotials is for NotifyMe, which is a app that can recevied notifications ba
 - `body`: The notification's body.  
 - `group`: Grouping messages. Grouping messages to make it easy to find message that you need, the value can be set freely.  
 - `bigText`: The notification's big text. It fits the sence that users need to view whole notification which has a body with many words in the status bar. You are advised to set the value to be `true` for SMS forwarding.  
-- `iconType`: The notification's small icon. Can take `0~6`. `0~5` for build-in icons，`6` for user-defined icons, which can be further set in `smallIcon`.  
-- `smallIcon`: The user-defined notification's small icon, The value is the name set when the icon is created. The icon is default (Take `0` for `iconType`) if not set or value does not exist.   
+- `iconType`: The notification's small icon. Can take `0~6`. `0~5` for build-in icons，`6~9` for user-defined icons, which can be further set in `smallIcon`. See "Notification Click Action Settings" for details.  
+- `smallIcon`: The user-defined notification's small icon, see "Notification Click Action Settings" for details.   
 It should be noted that for Pixel or devices with AOSP, the icon used should be a monochrome icon (the background is transparent), otherwise the colored part of the icon will be pure white, which is deliberately set by Google. On some highly customized systems, color ICONS can be displayed normally, such as ColorOS, MIUI, etc.  
 - `largeIcon`: The notification's small icon, The value is the name set when the icon is created. The icon won't exist in notification if not set or value does not exist.  
 - `id`: The notification's id, The new notification will overwrite the old notification with the same `id` in the status bar, Can take `[1,+∞)` . The value can also be `0`, which means that the App automatically sets the notification id to ensure that the notification will not be overwrote.  
 - `encryption`: Encrypt or not. The encryption method is `AES/CBC/PKCS5Padding` , The encrypted content is `title` and `body` . Please use `AesKey` in `App/Settings` to encrypt, initialization vector `iv` should fill in the `iv` item which can be created by yourself.  
 - `iv`: Initialization vector for AES encrypt，It is `16` bytes long and is used for the App to decrypt data.  
 - `invisible`: Whether notifications are visible, when set to true, notifications' `title` and `body` will not be displayed (Visible only within the app).  
-- `browse`: URL. When it was set, clicking on the notification will open the URL in browser. You can also search the `body`. When you do not set or set the value to non-URL, clicking the notification will open the App。  
-To search with the `body`, set the keyword for the search engine to `search_word`. For example: `https://www.baidu.com/s?wd=search_word`.  
+- `actionType`: Notification click action type, see "Notification Click Action Settings" for details.  
+- `action`: Notification click action, see "Notification Click Action Settings" for details.  
 - `channel`: The notification's small icon, The value is the name of channel which is set by user. The channel is default if not set or value does not exist.  
 ### Method 2: SmsForwarder  
 github: https://github.com/pppscn/SmsForwarder  
