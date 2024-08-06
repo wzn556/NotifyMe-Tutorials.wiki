@@ -4,6 +4,8 @@
 
 <img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />
 
+
+
 小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
 
 - 使用应用内置通知图标；
@@ -85,6 +87,8 @@
 > 此种方法添加的小图标并不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
 
 <img src="./assets/small_icons/add/add.png" alt="add" width="220"  /><img src="./assets/small_icons/add/add_complete.png" alt="add_complete" width="220" />
+
+
 
 - 发送消息时，将`iconType`设置为`6`，将`smallIcon`设置为导入小图标时输入的名称（以`Lena`为例），即可使用。
 
@@ -168,6 +172,8 @@
 
 <img src="./assets/small_icons/import/import_0.png" alt="import_0" width="220" /><img src="./assets/small_icons/import/import_1.png" alt="import_1" width="220" /><img src="./assets/small_icons/import/import_view.png" alt="import_view" width="220" />
 
+
+
 ```json
 {
     "data": {
@@ -218,6 +224,8 @@
 
 <img src="./assets/small_icons/json/icon_view.png" alt="icon_view" align="left" width="350" />
 
+
+
 - 各键值对对应数据如下：
 
 `bitmap`：消息图标位图数据，将png格式图片（尺寸72×72或略小，背景透明，图形纯白）转换为Base64字符串使用。可使用网站[图片转Base64 (lddgo.net)](https://www.lddgo.net/convert/imagebasesix)进行转换，注意删掉前面的`data:image/png;base64,`部分。
@@ -233,6 +241,8 @@
 > 在某些系统中（例如ColorOS），彩色`bitmap`能够以完整的色彩显示（不会显示背景色`color`），如下图；但在（类）原生系统中，彩色`bitmap`会强制转化为白色。其他系统表现可能不同，可测试后反馈，便于作者在此补充。
 >
 > <img src="./assets/small_icons/json/coloros.png" alt="coloros" align="left" width="350" />
+>
+> 
 
 - 使用时的消息JSON如下：
 
