@@ -2,9 +2,7 @@
 
 小图标指图中1处指向的图标：
 
-<img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />
-
-
+<img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />  
 
 小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
 
