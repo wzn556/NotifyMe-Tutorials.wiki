@@ -155,7 +155,7 @@
 >
 > 此方法与[图片添加](# 图片添加)原理相同，同样不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
 
-![web_view](./assets/small_icons/web/web_view.png)![web_cache](./assets/small_icons/web/web_cache.png)![web_clear](./assets/small_icons/web/web_clear.png)
+![web_view](./assets/small_icons/web/web_view.png) ![web_cache](./assets/small_icons/web/web_cache.png) ![web_clear](./assets/small_icons/web/web_clear.png)
 
 
 
@@ -167,7 +167,7 @@
 - 发送消息时，将`iconType`设置为`8`，将`smallIcon`设置为导入图标的名称（例如本示例中的`cuiliang.quicker`），即可使用。
 - 在`配置/顶部菜单/其他小图标/导入图标`单击可删除图标（或通过`导入图标`界面的`菜单/清空图标`删除所有图标）。
 
-![import_0](./assets/small_icons/import/import_0.png)![import_1](./assets/small_icons/import/import_1.png)![import_view](./assets/small_icons/import/import_view.png)
+![import_0](./assets/small_icons/import/import_0.png) ![import_1](./assets/small_icons/import/import_1.png) ![import_view](./assets/small_icons/import/import_view.png)
 
 
 
