@@ -2,15 +2,17 @@
 
 小图标指图中1处指向的图标：
 
-<img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />
+![notification_mark](./assets/notification_mark.png)
 
-<br />小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
+小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
 
 - 使用应用内置通知图标；
 - 使用`配置/小图标/＋`添加的通知图标（应用内提前设置）；
 - 使用网络通知图标（发送消息时设置）；
 - 使用`配置/小图标/顶部菜单/导入小图标`导入的通知图标（应用内提前设置）；
 - 使用消息JSON设置通知图标（发送消息时设置）。
+
+
 
 # 小图标具体设置
 
@@ -58,17 +60,16 @@
 		<td>4</td>
 		<td>5</td>
 	</tr>
-	<tr style="background-color: #D8D8D8;text-align: center;">
+	<tr style="background-color: #D8D8D8; text-align: center;">
         <td>对应图标</td>
-		<td><img src="./assets/small_icons/bulidin/0.png" alt="0"/></td>
-		<td><img src="./assets/small_icons/bulidin/1.png" alt="1"/></td>
-		<td><img src="./assets/small_icons/bulidin/2.png" alt="2"/></td>
-		<td><img src="./assets/small_icons/bulidin/3.png" alt="3"/></td>
-		<td><img src="./assets/small_icons/bulidin/4.png" alt="4"/></td>
-		<td><img src="./assets/small_icons/bulidin/5.png" alt="5"/></td>
+		<td><img src="./assets/small_icons/bulidin/0.png" alt="0" /></td>
+		<td><img src="./assets/small_icons/bulidin/1.png" alt="1" /></td>
+		<td><img src="./assets/small_icons/bulidin/2.png" alt="2" /></td>
+		<td><img src="./assets/small_icons/bulidin/3.png" alt="3" /></td>
+		<td><img src="./assets/small_icons/bulidin/4.png" alt="4" /></td>
+		<td><img src="./assets/small_icons/bulidin/5.png" alt="5" /></td>
 	</tr>
 </table>
-
 
 
 
@@ -84,9 +85,7 @@
 >
 > 此种方法添加的小图标并不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
 
-<img src="./assets/small_icons/add/add.png" alt="add" width="220"  /><img src="./assets/small_icons/add/add_complete.png" alt="add_complete" width="220" />
-
-<br/>
+![add](./assets/small_icons/add/add.png)![add_complete](./assets/small_icons/add/add_complete.png)
 
 - 发送消息时，将`iconType`设置为`6`，将`smallIcon`设置为导入小图标时输入的名称（以`Lena`为例），即可使用。
 
@@ -156,9 +155,9 @@
 >
 > 此方法与[图片添加](# 图片添加)原理相同，同样不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
 
-<img src="./assets/small_icons/web/web_view.png" alt="web_view" width="220" /><img src="./assets/small_icons/web/web_cache.png" alt="web_cache" width="220" /><img src="./assets/small_icons/web/web_clear.png" alt="web_clear" width="220" />
+![web_view](./assets/small_icons/web/web_view.png)![web_cache](./assets/small_icons/web/web_cache.png)![web_clear](./assets/small_icons/web/web_clear.png)
 
-<br >
+
 
 ### 批量导入
 
@@ -168,9 +167,9 @@
 - 发送消息时，将`iconType`设置为`8`，将`smallIcon`设置为导入图标的名称（例如本示例中的`cuiliang.quicker`），即可使用。
 - 在`配置/顶部菜单/其他小图标/导入图标`单击可删除图标（或通过`导入图标`界面的`菜单/清空图标`删除所有图标）。
 
-<img src="./assets/small_icons/import/import_0.png" alt="import_0" width="220" /><img src="./assets/small_icons/import/import_1.png" alt="import_1" width="220" /><img src="./assets/small_icons/import/import_view.png" alt="import_view" width="220" />
+![import_0](./assets/small_icons/import/import_0.png)![import_1](./assets/small_icons/import/import_1.png)![import_view](./assets/small_icons/import/import_view.png)
 
-<br />
+
 
 ```json
 {
@@ -220,9 +219,7 @@
 
 该JSON对象具有`bitmap`、`color`、`name`三个键值对。消息图标主要由`bitmap`和`color`组成，`bitmap`为消息图标的图形，应为背景透明的纯白色图形（图中1处白色图形），`color`为消息图标的背景色（图中2处深蓝色背景）,`name`为图标名称（图中3处）。
 
-<img src="./assets/small_icons/json/icon_view.png" alt="icon_view" align="left" width="350" />
-
-<br />
+![icon_view](./assets/small_icons/json/icon_view.png)
 
 - 各键值对对应数据如下：
 
@@ -238,9 +235,9 @@
 >
 > 在某些系统中（例如ColorOS），彩色`bitmap`能够以完整的色彩显示（不会显示背景色`color`），如下图；但在（类）原生系统中，彩色`bitmap`会强制转化为白色。其他系统表现可能不同，可测试后反馈，便于作者在此补充。
 >
-> <img src="./assets/small_icons/json/coloros.png" alt="coloros" align="left" width="350" />
+> ![coloros](./assets/small_icons/json/coloros.png)
 >
-> <br />
+> 
 
 - 使用时的消息JSON如下：
 
