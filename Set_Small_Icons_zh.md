@@ -85,7 +85,7 @@
 >
 > 此种方法添加的小图标并不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
 
-![add](./assets/small_icons/add/add.png)![add_complete](./assets/small_icons/add/add_complete.png)
+![add](./assets/small_icons/add/add.png) ![add_complete](./assets/small_icons/add/add_complete.png)
 
 - 发送消息时，将`iconType`设置为`6`，将`smallIcon`设置为导入小图标时输入的名称（以`Lena`为例），即可使用。
 
