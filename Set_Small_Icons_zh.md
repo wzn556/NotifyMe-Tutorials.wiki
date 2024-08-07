@@ -2,9 +2,9 @@
 
 小图标指图中1处指向的图标：
 
-<img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />  
+<img src="./assets/notification_mark.png" alt="notification_mark" align="left" width="350" />
 
-小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
+<br/>小图标通过`iconType`和`smallIcon`两个键值进行控制，支持以下几种使用方式：
 
 - 使用应用内置通知图标；
 - 使用`配置/小图标/＋`添加的通知图标（应用内提前设置）；
@@ -86,7 +86,7 @@
 
 <img src="./assets/small_icons/add/add.png" alt="add" width="220"  /><img src="./assets/small_icons/add/add_complete.png" alt="add_complete" width="220" />
 
-
+<br/>
 
 - 发送消息时，将`iconType`设置为`6`，将`smallIcon`设置为导入小图标时输入的名称（以`Lena`为例），即可使用。
 
@@ -158,7 +158,7 @@
 
 <img src="./assets/small_icons/web/web_view.png" alt="web_view" width="220" /><img src="./assets/small_icons/web/web_cache.png" alt="web_cache" width="220" /><img src="./assets/small_icons/web/web_clear.png" alt="web_clear" width="220" />
 
-
+<br/>
 
 ### 批量导入
 
@@ -170,7 +170,7 @@
 
 <img src="./assets/small_icons/import/import_0.png" alt="import_0" width="220" /><img src="./assets/small_icons/import/import_1.png" alt="import_1" width="220" /><img src="./assets/small_icons/import/import_view.png" alt="import_view" width="220" />
 
-
+<br/>
 
 ```json
 {
@@ -222,7 +222,7 @@
 
 <img src="./assets/small_icons/json/icon_view.png" alt="icon_view" align="left" width="350" />
 
-
+<br/>
 
 - 各键值对对应数据如下：
 
@@ -240,7 +240,7 @@
 >
 > <img src="./assets/small_icons/json/coloros.png" alt="coloros" align="left" width="350" />
 >
-> 
+> <br/>
 
 - 使用时的消息JSON如下：
 
