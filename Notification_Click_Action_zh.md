@@ -44,7 +44,7 @@
 
 # 根据URI启动
 
-- 当`actionType`为`1`，`action`设置为具体URI时，点击通知将打开URI。以URI为`https://www.baidu.com`为例，点击通知将打开网址https://www.baidu.com。
+- 当`actionType`为`1`，`action`设置为具体URI时，点击通知将打开URI。以URI为`https://www.baidu.com`为例，点击通知将打开网址 https://www.baidu.com 。
 
   > [!CAUTION]
   >

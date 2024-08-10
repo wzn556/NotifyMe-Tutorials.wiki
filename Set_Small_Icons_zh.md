@@ -119,7 +119,7 @@
 
 ### 网络图片
 
-- 发送消息时，将`iconType`设置为`7`，将`smallIcon`设置为图片的网址（需NotifyMe能够访问，以https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/assets/small_icons/web/Lena.jpeg为例），即可使用。
+- 发送消息时，将`iconType`设置为`7`，将`smallIcon`设置为图片的网址（需NotifyMe能够访问，以 https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/assets/small_icons/web/Lena.jpeg 为例），即可使用。
 
 ```json
 {
@@ -163,7 +163,7 @@
 
 #### 使用示例文件
 
-- 通过`配置/小图标/顶部菜单/导入小图标`可批量导入图标，支持使用网址导入或从文件导入。以https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json为例，可将该网址复制至文本栏，点击`确定`使用；或下载文件，通过`选择文件`导入。
+- 通过`配置/小图标/顶部菜单/导入小图标`可批量导入图标，支持使用网址导入或从文件导入。以 https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json 为例，可将该网址复制至文本栏，点击`确定`使用；或下载文件，通过`选择文件`导入。
 - 发送消息时，将`iconType`设置为`8`，将`smallIcon`设置为导入图标的名称（例如本示例中的`cuiliang.quicker`），即可使用。
 - 在`配置/顶部菜单/其他小图标/导入图标`单击可删除图标（或通过`导入图标`界面的`菜单/清空图标`删除所有图标）。
 
@@ -199,7 +199,7 @@
 
 #### 自定义导入文件
 
-- 导入文件为JSON数组形式的`.json`文件（格式见https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json），该JSON数组包含一个或多个JSON对象，JSON对象的具体内容见[JSON图标](#JSON图标)。
+- 导入文件为JSON数组形式的`.json`文件（格式见 https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json ），该JSON数组包含一个或多个JSON对象，JSON对象的具体内容见[JSON图标](#JSON图标)。
 
 
 

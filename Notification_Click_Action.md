@@ -2,9 +2,9 @@
 
 The notification click action is controlled by two key values, `actionType` and `action` , which support the following usage:
 
-| actionType |                 0                 |                  1                  |                           2                           |                      3                      |
-| :--------: | :-------------------------------: | :---------------------------------: | :---------------------------------------------------: | :-----------------------------------------: |
-|   action   | [Start NotifyMe](#Start-NotifyMe) | [Start with URI](#(Start-with-URI)) | [Start with Package Name](#(Start-with-Package-Name)) | [Start with Activity](#Start-with-Activity) |
+| actionType |                 0                 |                 1                 |                          2                          |                      3                      |
+| :--------: | :-------------------------------: | :-------------------------------: | :-------------------------------------------------: | :-----------------------------------------: |
+|   action   | [Start NotifyMe](#Start-NotifyMe) | [Start with URI](#Start-with-URI) | [Start with Package Name](#Start-with-Package-Name) | [Start with Activity](#Start-with-Activity) |
 
 
 
