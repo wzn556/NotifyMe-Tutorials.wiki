@@ -5,8 +5,8 @@ Github: https://github.com/pppscn/SmsForwarder
 - Create `Senders`: Choose `Webhook` to create `Senders`
 - Method: `POST`
 - Webhook Server：`https://send.notifyme-f7507.521933.xyz`
-- Replace the content in the quotation marks following `to` in the following Params (select a specific Params based on [Sms Forward](# Sms Forward) or [App Forward](# App Forward)) with the copied token in NotifyMe (NotifyMe-Settings/Share Token)
-- The definition of items in the Params and [Advanced Use](Advanced_Use) can be found in [JSON Interpretation](#json-interpretation)  
+- Replace the content in the quotation marks following `to` in the following Params (select a specific Params based on [Sms Forward](#Sms-Forward) or [App Forward](#App-Forward)) with the copied token in NotifyMe (NotifyMe-Settings/Share Token)
+- The definition of items in the Params and [Advanced Use](Advanced-Use) can be found in [JSON Interpretation](#json-interpretation)  
 
 ## Sms Forward
 
@@ -81,7 +81,7 @@ Github：https://github.com/whyour/qinglong
   data:{"data":{"body":"$content","group":"Qinglong","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":60}
   ```
 
-- The definition of items in the webhookBody and [Advanced Use](Advanced_Use) can be find in [JSON Interpretation](Advanced_Use#json-interpretation).
+- The definition of items in the webhookBody and [Advanced Use](Advanced-Use) can be find in [JSON Interpretation](Advanced_Use#json-interpretation).
 
 ![en_qinglong](./assets/usage_scenarios/en_qinglong.png)
 

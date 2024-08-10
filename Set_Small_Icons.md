@@ -84,7 +84,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 
 > [!CAUTION]
 >
-> Small icons added in this method are not in line with the Google specification. If your OS is AOSP (or based on AOSP) or icons do not work well(For example, the icon is completely white, or it is wrapped in other pattern, etc.), use either [Batch import](#Batch import) or [JSON Icons](#JSON Icons) .
+> Small icons added in this method are not in line with the Google specification. If your OS is AOSP (or based on AOSP) or icons do not work well(For example, the icon is completely white, or it is wrapped in other pattern, etc.), use either [Batch Import](#Batch-Import) or [JSON Icons](#JSON-Icons) .
 
 ![add](./assets/small_icons/add/add.png) ![add_complete](./assets/small_icons/add/add_complete.png)
 
@@ -154,7 +154,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 >
 > If the image on the internet changed, click `Profiles/Top Menu/Other Small Icons/Cached Icons` to remove the icon (or through `Menu/Clear Icons` in the `Cached Icons` interface to remove all cached icons) and send a message again to make NotifyMe re-cache the icon.
 >
-> This method works in the same way as [Add with Pictures](#Add with Pictures) and also does not comply with the Google specification. If you are using AOSP(or based on AOSP), or it doesn't work well(for example the icon is completely white, or it's wrapped in other pattern), use either [Batch Import](#Batch Import) or [JSON Icons](#JSON Icons).
+> This method works in the same way as [Add with Pictures](#Add-with-Pictures) and also does not comply with the Google specification. If you are using AOSP(or based on AOSP), or it doesn't work well(for example the icon is completely white, or it's wrapped in other pattern), use either [Batch Import](#Batch-Import) or [JSON Icons](#JSON-Icons).
 
 ![web_view](./assets/small_icons/web/web_view.png) ![web_cache](./assets/small_icons/web/web_cache.png) ![web_clear](./assets/small_icons/web/web_clear.png)
 
@@ -200,7 +200,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 
 #### Custom Import File
 
-- The import file is a `.json` file in the form of a JSON array (https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json) that contains one or more JSON objects, the details of which can be found in [JSON Icons](#JSON Icons).
+- The import file is a `.json` file in the form of a JSON array (https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json) that contains one or more JSON objects, the details of which can be found in [JSON Icons](#JSON-Icons).
 
 
 
@@ -232,7 +232,7 @@ The JSON object has three keys(`bitmap` , `color` , and `name`). The icon mainly
 
 > [!CAUTION]
 >
-> The bitmap should not be too large, or a `Android message is too big` error may occur when sending the message, and the recommended size is 72 × 72(can be slightly smaller, but not larger) . When there are too many details in the Image, the bitmap will also be too large even if the size is set to 72 × 72, the image should be compressed(loss of clarity), or use Image Trace in Illustrator to deal with the icon which can remove some of the details but keep the clarity). Oversize bitmap have no effect in [Batch Import](#Batch Import) , but it is still recommended to reduce the bitmap volume.
+> The bitmap should not be too large, or a `Android message is too big` error may occur when sending the message, and the recommended size is 72 × 72(can be slightly smaller, but not larger) . When there are too many details in the Image, the bitmap will also be too large even if the size is set to 72 × 72, the image should be compressed(loss of clarity), or use Image Trace in Illustrator to deal with the icon which can remove some of the details but keep the clarity). Oversize bitmap have no effect in [Batch Import](#Batch-Import) , but it is still recommended to reduce the bitmap volume.
 >
 > In some OSs(such as ColorOS), colorful bitmap can be displayed as a full color (no background color is shown), as shown below; but in AOSP(or based on AOSP), colorful bitmap is forced to be white.  Other OSs may perform differently and can be tested for feedback for me to add here.
 >

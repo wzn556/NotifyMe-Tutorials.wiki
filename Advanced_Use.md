@@ -41,20 +41,20 @@
 - `body`: The notification's body.
 - `group`: Grouping messages. Grouping messages to make it easy to find message that you need, the value can be set freely.
 - `bigText`: The notification's big text. It fits the sence that users need to view the whole notification which has a body with many words in the status bar. You are advised to set the value to be `true` for SMS forwarding.
-- `iconType` and `smallIcon`: The notification's small icon. See [Set Small Icons]() for details.
+- `iconType` and `smallIcon`: The notification's small icon. See [Set Small Icons](Set-Small-Icons) for details.
 - `largeIcon`: The notification's large icon, The value is the name when the icon is created. The icon won't display in notification if it was not set or value does not exist.
 - `id`: The notification's id, The new notification will override the old notification with the same `id` in the status bar, Can take `[1,+∞)` . The value can also be `0`, which means that the App automatically sets the notification id to ensure that the existing notification will not be override.
 - `encryption`: Encrypt or not. The encryption method is `AES/CBC/PKCS5Padding` , The encrypted content is `title` and `body` . Please use `AesKey` in `App/Settings` to encrypt, initialization vector `iv` should fill in the `iv` item which can be created by yourself.
 - `iv`: Initialization vector for AES encrypt，It is `16` bytes long and used for the App to decrypt data.
 - `invisible`: Whether notifications are visible, when set to true, notifications' `title` and `body` will not be displayed.
-- `actionType` and `action`: Notification click action, see [Notification Click Action]() for details.  
+- `actionType` and `action`: Notification click action, see [Notification Click Action](Notification-Click-Action) for details.  
 - `channel`: The notification's channel, The value is the name of channel which is set by you. The channel is default if it was not set or value does not exist.
 
 # Others
 
 See below for [Usage Scenarios](Usage_Scenarios)。
 
-1. [SmsForwarder](Usage_Scenarios#SmsForwarder)
-2. [Qinglong](Usage_Scenarios#Qinglong)
-3. [Quicker](Usage_Scenarios#Quicker)
+1. [SmsForwarder](Usage-Scenarios#SmsForwarder)
+2. [Qinglong](Usage-Scenarios#Qinglong)
+3. [Quicker](Usage-Scenarios#Quicker)
 

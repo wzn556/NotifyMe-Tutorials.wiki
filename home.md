@@ -1,4 +1,4 @@
-# NotifyMe
+# NotifyMe（3.4.3）
 
 ## Abstract | 概述
 

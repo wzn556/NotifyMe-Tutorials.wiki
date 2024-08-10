@@ -49,4 +49,4 @@ Clicking the icon `√` in the figure to send the message, and it will return `R
 
 # Others
 
-Notify supports [Advanced Use](Advanced_Use) such as setting small icons, large icons, ringtones, group, and so on.
+Notify supports [Advanced Use](Advanced-Use) such as setting small icons, large icons, ringtones, group, and so on.
