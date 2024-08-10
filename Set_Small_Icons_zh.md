@@ -10,7 +10,7 @@
 - 使用`配置/小图标/＋`添加的通知图标（应用内提前设置）；
 - 使用网络通知图标（发送消息时设置）；
 - 使用`配置/小图标/顶部菜单/导入小图标`导入的通知图标（应用内提前设置）；
-- 使用消息JSON设置通知图标（发送消息时设置）。
+- 使用JSON设置通知图标（发送消息时设置）。
 
 
 
@@ -83,7 +83,7 @@
 
 > [!CAUTION]
 >
-> 此种方法添加的小图标并不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
+> 此种方法添加的小图标并不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[JSON图标](#JSON图标)。
 
 ![add](./assets/small_icons/add/add.png) ![add_complete](./assets/small_icons/add/add_complete.png)
 
@@ -149,11 +149,11 @@
 
 > [!CAUTION]
 >
-> 首次使用时NoyifyMe会从网络保存此图片缓存，由于网络访问需要时间，可能会存在一定延迟。再次使用，NotifyMe会直接从缓存调用此图片，不会因为网络访问导致延迟。
+> 首次使用时NotifyMe会从网络保存此图片缓存，由于网络访问需要时间，可能会存在一定延迟。再次使用，NotifyMe会直接从缓存调用此图片，不会因为网络访问导致延迟。
 >
 > 若网络图片发生变更，需在`配置/顶部菜单/其他小图标/缓存图标`单击删除该图标（或通过`缓存图标`界面的`菜单/清空图标`删除所有缓存图标），再次发送消息使NotifyMe重新缓存该图标。
 >
-> 此方法与[图片添加](# 图片添加)原理相同，同样不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[消息JSON](# 消息JSON)。
+> 此方法与[图片添加](# 图片添加)原理相同，同样不符合Google规范，如果使用的系统为原生（类原生）系统，或使用时效果不佳（如出现图标为全白，或被其他图形包裹等情况），请使用[批量导入](# 批量导入)或[JSON图标](#JSON图标)。
 
 ![web_view](./assets/small_icons/web/web_view.png) ![web_cache](./assets/small_icons/web/web_cache.png) ![web_clear](./assets/small_icons/web/web_clear.png)
 
@@ -199,11 +199,11 @@
 
 #### 自定义导入文件
 
-- 导入文件为JSON数组形式的`.json`文件（格式见https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json），该JSON数组包含一个或多个JSON对象，JSON对象的具体内容见[消息JSON](# 消息JSON)。
+- 导入文件为JSON数组形式的`.json`文件（格式见https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json），该JSON数组包含一个或多个JSON对象，JSON对象的具体内容见[JSON图标](#JSON图标)。
 
 
 
-### 消息JSON
+### JSON图标
 
 - 发送消息时，将`iconType`设置为`9`，将`smallIcon`设置为JSON对象，即可使用。
 
@@ -217,7 +217,7 @@
 }
 ```
 
-该JSON对象具有`bitmap`、`color`、`name`三个键值对。消息图标主要由`bitmap`和`color`组成，`bitmap`为消息图标的图形，应为背景透明的纯白色图形（图中1处白色图形），`color`为消息图标的背景色（图中2处深蓝色背景）,`name`为图标名称（图中3处）。
+该JSON对象具有`bitmap`、`color`、`name`三个键值对。消息图标主要由`bitmap`和`color`组成，`bitmap`为消息图标的图形，应为背景透明的纯白色图形（图中2处白色图形），`color`为消息图标的背景色（图中1处蓝色背景）,`name`为图标名称（图中3处）。
 
 ![icon_view](./assets/small_icons/json/icon_view.png)
 
