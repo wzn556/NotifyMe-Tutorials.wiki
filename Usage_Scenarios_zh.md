@@ -52,7 +52,7 @@ Github：https://github.com/pppscn/SmsForwarder
           "data": {
               "title": "[title]",
               "body": "[msg]",
-              "group": "[from]"
+              "group": "{{APP_NAME}}"
           }
       }
   }
@@ -60,7 +60,7 @@ Github：https://github.com/pppscn/SmsForwarder
   
 - 通知通道及转发规则创建
 
-  ![app_1](./assets/usage_scenarios/app_1.png) ![app_2](./assets/usage_scenarios/app_2.png)
+  ![app_1](./assets/usage_scenarios/app_1.png) ![app_2](./assets/usage_scenarios/app_2.png) ![app_3](./assets/usage_scenarios/app_3.png)
 
 
 

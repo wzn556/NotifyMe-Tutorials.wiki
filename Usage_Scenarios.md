@@ -47,7 +47,7 @@ Github: https://github.com/pppscn/SmsForwarder
           "data": {
               "title": "[title]",
               "body": "[msg]",
-              "group": "[from]"
+              "group": "{{APP_NAME}}"
           }
       }
   }
@@ -55,7 +55,7 @@ Github: https://github.com/pppscn/SmsForwarder
   
 - Create senders and forwarding rule
 
-    ![en_app_1](./assets/usage_scenarios/en_app_1.png) ![en_app_2](./assets/usage_scenarios/en_app_2.png)
+    ![en_app_1](./assets/usage_scenarios/en_app_1.png) ![en_app_2](./assets/usage_scenarios/en_app_2.png) ![en_app_3](./assets/usage_scenarios/en_app_3.png)
 
 
 
