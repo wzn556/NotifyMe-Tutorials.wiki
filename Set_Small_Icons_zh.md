@@ -197,6 +197,24 @@
 }
 ```
 
+
+
+#### 使用”Android 通知图标规范适配计划“图标库
+
+- ”Android 通知图标规范适配计划“旨在：为国内 Android 不规范的 APP 和厂商适配原生通知图标与规范图标修复，规范国内乱七八糟的 APP 生态，让国内用户也能体验到原生 Android 通知图标的规范美。
+- 项目地址：[Android 通知图标规范适配计划](https://fankes.github.io/AndroidNotifyIconAdapt/) | [Github](https://github.com/fankes/AndroidNotifyIconAdapt)
+- 使用方法：
+
+  通过`配置/小图标/顶部菜单/导入小图标`批量导入图标，可将网址 `https://raw.githubusercontent.com/fankes/AndroidNotifyIconAdapt/main/APP/NotifyIconsSupportConfig.json` 复制至文本栏，点击`确定`使用；或下载文件，通过`选择文件`导入。
+
+> [!IMPORTANT]
+>
+> 请尊重原项目作者@fankes的劳动成果，转载时**务必在显著的地方声明对原项目的引用和来源**。
+
+![import_0](./assets/small_icons/import/import_0.png) ![import_1](./assets/small_icons/import/import_1.png) ![import_view](./assets/small_icons/import/import_view_1.png)
+
+
+
 #### 自定义导入文件
 
 - 导入文件为JSON数组形式的`.json`文件（格式见 https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json ），该JSON数组包含一个或多个JSON对象，JSON对象的具体内容见[JSON图标](#JSON图标)。
@@ -213,11 +231,12 @@
 {
     "bitmap": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAAAXNSR0IArs4c6QAAAvpJREFUeF7tm9tNxDAQRe1OoBOoBLYSoBKgEugEOjF7pUSyInb9mnvHidY/fGCS7NkzY884xHAbVwnEGfmklB5CCL8xxl/v55sKUErpLoTwHkIAoLcY4+sN0EJgsQZwAGkd7pCmMGiB83XBFldI7oBSSgijl0IouUFyBZRSgjXINzXjFGP8qJloOccF0CYZt3yee/XKJgdUyDc1sKSQpIAq800JEvZGjyqTZIAa8800kOiABvLNFJCogAzyjTskGiABnBXedwgBWwBK3UYBZJSMS/bkv387lygfDEjmgIyTcRMkRnFrBoiYjFsgme+RTAAJ8801WOgf3bfQrJk7DMgh32w/F5IzillKnTYEyDHfABJWL4DBT9roAuScb2DKJxvMSrwXUKJ9ZdcvjBqMasz29r2AfjatUQUvaZE6ahD6xmh25f1jBSSEF/IOZdf83wfoMmi90LKCPYlBAQ5KC0moDQECqAunEQqbaOVF/vDDgCawido8MwN0VJtMAWU24QDwWRFn2T0obQ8KoCPZRAN0FJvogJxtOqFmG9k3SQAtkLCpxBHzrnKTDFAWcgAEUOpdeNfRtRxQZtP6HpBysWte6VwAbTaXpTc7rAE2Fb2ugBab5K2TeO7u11Kvnlh7wZZ5Dr3s5kLXG5DSHpybYdlvGm6AhM3+Zmso1XzL17L0tNGVZI8ua2YAxG7ZDlnjCkgQWsPWuAEih5aZNZ6AWt5qbclPpta4ACKFFsUaOSBSaKGN8diiWc9cyT6IcIYvO2GlAzIOLYk1shAzDi2ZNUpAFquW3BoJIKNK3cUaOiCD0HK1RgGo5n/ALq267tZQAQ2E1jTWsAH1VOpTWUMD1LHnmdIaCqCOxDytNSxAtaE1vTXmgBpCaxfWmAKqDK1dWWMNqFRO7M4aM0CF0NqtNSaACqG1a2usAP0XWs1vT/R0+ZR/09UwSynhHR+8vpKPw1gzbFA6J5/sIoezxgLQuik8pDXDgJQ5wPteXTnI+6GV978BKtC+ASoA+gM1yWtYaHIK6AAAAABJRU5ErkJggg==",
     "color": "#ff1d93ec",
-    "name": "cuiliang.quicker"
+    "name": "cuiliang.quicker",
+    "contributor": "wzn556"
 }
 ```
 
-该JSON对象具有`bitmap`、`color`、`name`三个键值对。消息图标主要由`bitmap`和`color`组成，`bitmap`为消息图标的图形，应为背景透明的纯白色图形（图中2处白色图形），`color`为消息图标的背景色（图中1处蓝色背景）,`name`为图标名称（图中3处）。
+该JSON对象具有`bitmap`、`color`、`name`、`contributor`四个键值对。消息图标主要由`bitmap`和`color`组成，`bitmap`为消息图标的图形，应为背景透明的纯白色图形（图中2处白色图形），`color`为消息图标的背景色（图中1处蓝色背景）,`name`为图标名称（图中3处），`contributor`为贡献者名称。
 
 ![icon_view](./assets/small_icons/json/icon_view.png)
 

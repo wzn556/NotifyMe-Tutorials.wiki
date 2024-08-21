@@ -198,6 +198,24 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 }
 ```
 
+#### Use the Icon Library "AndroidNotifyIconAdapt"
+
+- The purpose of "AndroidNotifyIconAdapt" is to help Android non-standard APP and manufacturers adapt native notification icons, so that Chinese users can experience the beauty of standard native Android notification icons.
+
+- Project Address: [AndroidNotifyIconAdapt](https://fankes.github.io/AndroidNotifyIconAdapt/) | [Github](https://github.com/fankes/AndroidNotifyIconAdapt)
+
+- Usage：
+
+  Batch import icons via `Profiles/Small Icons/Top Menu/Import Small Icons`. You can copy the URL `https://raw.githubusercontent.com/fankes/AndroidNotifyIconAdapt/main/APP/NotifyIconsSupportConfig.json` into the textfield, click `Ok` to use it, or download the file and import it via `From File`.
+
+> [!IMPORTANT]
+>
+> Please respect the work of the original project author, @fankes , and be sure to **state the references and sources of the original project in prominent places when reprinting**.
+
+![import_0](./assets/small_icons/import/import_0.png) ![import_1](./assets/small_icons/import/import_1.png) ![import_view](./assets/small_icons/import/import_view_1.png)
+
+
+
 #### Custom Import File
 
 - The import file is a `.json` file in the form of a JSON array (https://raw.githubusercontent.com/wzn556/NotifyMe-Tutorials/main/import.json) that contains one or more JSON objects, the details of which can be found in [JSON Icons](#JSON-Icons).
@@ -214,11 +232,12 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 {
     "bitmap": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAAAXNSR0IArs4c6QAAAvpJREFUeF7tm9tNxDAQRe1OoBOoBLYSoBKgEugEOjF7pUSyInb9mnvHidY/fGCS7NkzY884xHAbVwnEGfmklB5CCL8xxl/v55sKUErpLoTwHkIAoLcY4+sN0EJgsQZwAGkd7pCmMGiB83XBFldI7oBSSgijl0IouUFyBZRSgjXINzXjFGP8qJloOccF0CYZt3yee/XKJgdUyDc1sKSQpIAq800JEvZGjyqTZIAa8800kOiABvLNFJCogAzyjTskGiABnBXedwgBWwBK3UYBZJSMS/bkv387lygfDEjmgIyTcRMkRnFrBoiYjFsgme+RTAAJ8801WOgf3bfQrJk7DMgh32w/F5IzillKnTYEyDHfABJWL4DBT9roAuScb2DKJxvMSrwXUKJ9ZdcvjBqMasz29r2AfjatUQUvaZE6ahD6xmh25f1jBSSEF/IOZdf83wfoMmi90LKCPYlBAQ5KC0moDQECqAunEQqbaOVF/vDDgCawido8MwN0VJtMAWU24QDwWRFn2T0obQ8KoCPZRAN0FJvogJxtOqFmG9k3SQAtkLCpxBHzrnKTDFAWcgAEUOpdeNfRtRxQZtP6HpBysWte6VwAbTaXpTc7rAE2Fb2ugBab5K2TeO7u11Kvnlh7wZZ5Dr3s5kLXG5DSHpybYdlvGm6AhM3+Zmso1XzL17L0tNGVZI8ua2YAxG7ZDlnjCkgQWsPWuAEih5aZNZ6AWt5qbclPpta4ACKFFsUaOSBSaKGN8diiWc9cyT6IcIYvO2GlAzIOLYk1shAzDi2ZNUpAFquW3BoJIKNK3cUaOiCD0HK1RgGo5n/ALq267tZQAQ2E1jTWsAH1VOpTWUMD1LHnmdIaCqCOxDytNSxAtaE1vTXmgBpCaxfWmAKqDK1dWWMNqFRO7M4aM0CF0NqtNSaACqG1a2usAP0XWs1vT/R0+ZR/09UwSynhHR+8vpKPw1gzbFA6J5/sIoezxgLQuik8pDXDgJQ5wPteXTnI+6GV978BKtC+ASoA+gM1yWtYaHIK6AAAAABJRU5ErkJggg==",
     "color": "#ff1d93ec",
-    "name": "cuiliang.quicker"
+    "name": "cuiliang.quicker",
+    "contributor": "wzn556"
 }
 ```
 
-The JSON object has three keys(`bitmap` , `color` , and `name`). The icon mainly consists of `bitmap` and `color`. `bitmap`(white pattern at 2 in the figure) is the icon's pattern and should be pure white with a transparent background. `color` is the background color of the icon(bule background at 1 in the figure) , `name` is the name of the icon(at 3 in Figure).
+The JSON object has four keys(`bitmap` , `color` ,  `name`，and `contributor`). The icon mainly consists of `bitmap` and `color`. `bitmap`(white pattern at 2 in the figure) is the icon's pattern and should be pure white with a transparent background. `color` is the background color of the icon(bule background at 1 in the figure) , `name` is the name of the icon(at 3 in Figure)，`contributor` is the contributor of the icon.
 
 ![icon_view](./assets/small_icons/json/icon_view.png)
 
@@ -256,7 +275,8 @@ The JSON object has three keys(`bitmap` , `color` , and `name`). The icon mainly
             "smallIcon":{
                 "bitmap": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAYAAABV7bNHAAAAAXNSR0IArs4c6QAAAvpJREFUeF7tm9tNxDAQRe1OoBOoBLYSoBKgEugEOjF7pUSyInb9mnvHidY/fGCS7NkzY884xHAbVwnEGfmklB5CCL8xxl/v55sKUErpLoTwHkIAoLcY4+sN0EJgsQZwAGkd7pCmMGiB83XBFldI7oBSSgijl0IouUFyBZRSgjXINzXjFGP8qJloOccF0CYZt3yee/XKJgdUyDc1sKSQpIAq800JEvZGjyqTZIAa8800kOiABvLNFJCogAzyjTskGiABnBXedwgBWwBK3UYBZJSMS/bkv387lygfDEjmgIyTcRMkRnFrBoiYjFsgme+RTAAJ8801WOgf3bfQrJk7DMgh32w/F5IzillKnTYEyDHfABJWL4DBT9roAuScb2DKJxvMSrwXUKJ9ZdcvjBqMasz29r2AfjatUQUvaZE6ahD6xmh25f1jBSSEF/IOZdf83wfoMmi90LKCPYlBAQ5KC0moDQECqAunEQqbaOVF/vDDgCawido8MwN0VJtMAWU24QDwWRFn2T0obQ8KoCPZRAN0FJvogJxtOqFmG9k3SQAtkLCpxBHzrnKTDFAWcgAEUOpdeNfRtRxQZtP6HpBysWte6VwAbTaXpTc7rAE2Fb2ugBab5K2TeO7u11Kvnlh7wZZ5Dr3s5kLXG5DSHpybYdlvGm6AhM3+Zmso1XzL17L0tNGVZI8ua2YAxG7ZDlnjCkgQWsPWuAEih5aZNZ6AWt5qbclPpta4ACKFFsUaOSBSaKGN8diiWc9cyT6IcIYvO2GlAzIOLYk1shAzDi2ZNUpAFquW3BoJIKNK3cUaOiCD0HK1RgGo5n/ALq267tZQAQ2E1jTWsAH1VOpTWUMD1LHnmdIaCqCOxDytNSxAtaE1vTXmgBpCaxfWmAKqDK1dWWMNqFRO7M4aM0CF0NqtNSaACqG1a2usAP0XWs1vT/R0+ZR/09UwSynhHR+8vpKPw1gzbFA6J5/sIoezxgLQuik8pDXDgJQ5wPteXTnI+6GV978BKtC+ASoA+gM1yWtYaHIK6AAAAABJRU5ErkJggg==",
                 "color": "#ff1d93ec",
-                "name": "cuiliang.quicker"
+                "name": "cuiliang.quicker",
+    			"contributor": "wzn556"
             },
             "largeIcon":"largeIcon_0",
             "id":"0",
