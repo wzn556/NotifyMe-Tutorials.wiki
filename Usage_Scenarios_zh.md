@@ -41,6 +41,8 @@ Github：https://github.com/pppscn/SmsForwarder
 
 ## 应用通知转发
 
+- 导入应用图标。具体参见[使用”Android 通知图标规范适配计划“图标库](Set_Small_Icons_zh####使用”Android 通知图标规范适配计划“图标库)。
+
 - 消息模板
 
   ```json
@@ -52,7 +54,9 @@ Github：https://github.com/pppscn/SmsForwarder
           "data": {
               "title": "[title]",
               "body": "[msg]",
-              "group": "{{APP_NAME}}"
+              "group": "{{APP_NAME}}",
+              "iconType": 8,
+              "smallIcon": "[from]"
           }
       }
   }

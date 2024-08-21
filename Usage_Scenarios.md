@@ -36,6 +36,8 @@ Github: https://github.com/pppscn/SmsForwarder
 
 ## App Forward
 
+- Import small icons. View [Use the Icon Library "AndroidNotifyIconAdapt"](Set_Small_Icons####Use-the-Icon-Library-"AndroidNotifyIconAdapt")
+
 - Params
 
   ```json
@@ -47,7 +49,9 @@ Github: https://github.com/pppscn/SmsForwarder
           "data": {
               "title": "[title]",
               "body": "[msg]",
-              "group": "{{APP_NAME}}"
+              "group": "{{APP_NAME}}",
+              "iconType": 8,
+              "smallIcon": "[from]"
           }
       }
   }
