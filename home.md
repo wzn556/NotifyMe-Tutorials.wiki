@@ -33,3 +33,8 @@ NotifyMe是一个安卓App，通过此App你可以向你的安卓设备发送通
 ### 中文
 
 ![messages](./assets/home/screenshot/zh/messages.png) ![profiles](./assets/home/screenshot/zh/profiles.png) ![settings](./assets/home/screenshot/zh/settings.png)
+
+## Feedback | 交流反馈
+
+Telegram: https://t.me/+A_95tYx7rGJlZWE1
+
