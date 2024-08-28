@@ -16,7 +16,7 @@ Github: https://github.com/pppscn/SmsForwarder
   {
       "data": {
           "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-          "ttl": 60,
+          "ttl": 86400,
           "priority": "normal",
           "data": {
               "title": "[from]",
@@ -44,7 +44,7 @@ Github: https://github.com/pppscn/SmsForwarder
   {
       "data": {
           "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-          "ttl": 60,
+          "ttl": 86400,
           "priority": "normal",
           "data": {
               "title": "[title]",
@@ -82,7 +82,7 @@ Github：https://github.com/whyour/qinglong
   Replace the content in the quotation marks following `to` with the copied token in NotifyMe (NotifyMe-Settings/Share Token).
 
   ```json
-  data:{"data":{"body":"$content","group":"Qinglong","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":60}
+  data:{"data":{"body":"$content","group":"Qinglong","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":86400}
   ```
 
 - The definition of items in the webhookBody and [Advanced Use](Advanced-Use) can be find in [JSON Interpretation](Advanced_Use#json-interpretation).

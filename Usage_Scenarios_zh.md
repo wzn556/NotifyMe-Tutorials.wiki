@@ -21,7 +21,7 @@ Github：https://github.com/pppscn/SmsForwarder
   {
       "data": {
           "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-          "ttl": 60,
+          "ttl": 86400,
           "priority": "normal",
           "data": {
               "title": "[from]",
@@ -49,7 +49,7 @@ Github：https://github.com/pppscn/SmsForwarder
   {
       "data": {
           "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-          "ttl": 60,
+          "ttl": 86400,
           "priority": "normal",
           "data": {
               "title": "[title]",
@@ -87,7 +87,7 @@ Github：https://github.com/whyour/qinglong
   将`to`后面引号内的内容替换为NotifyMe中复制的token（NotifyMe-设置/分享Token）。
   
   ```json
-  data:{"data":{"body":"$content","group":"青龙","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":60}
+  data:{"data":{"body":"$content","group":"青龙","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":86400}
   ```
 
 - webhookBody中各项的定义及设置小图标、通知点击动作等[进阶使用](Advanced_Use_zh)参见[JSON数据说明](Advanced_Use_zh#JSON数据说明)。
