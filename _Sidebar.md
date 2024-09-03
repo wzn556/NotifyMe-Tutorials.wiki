@@ -6,11 +6,11 @@
 
 ## [Usage Scenarios](Usage_Scenarios) | [应用场景](Usage_Scenarios_zh)
 
-- ### [SmsForwarder](Usage-Scenarios#SmsForwarder) | [短信转发器](Usage_Scenarios_zh#短信转发器)
+- ### [SmsForwarder](Usage_Scenarios#SmsForwarder) | [短信转发器](Usage_Scenarios_zh#短信转发器)
 
-- ### [Qinglong](Usage-Scenarios#Qinglong) | [青龙](Usage_Scenarios_zh#青龙)
+- ### [Qinglong](Usage_Scenarios#Qinglong) | [青龙](Usage_Scenarios_zh#青龙)
 
-- ### [Quicker](Usage-Scenarios#Quicker) | [Quicker](Usage_Scenarios_zh#Quicker)
+- ### [Quicker](Usage_Scenarios#Quicker) | [Quicker](Usage_Scenarios_zh#Quicker)
 
 ## [Set Small Icons](Set_Small_Icons) | [设置小图标](Set_Small_Icons_zh)
 

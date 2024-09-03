@@ -55,7 +55,7 @@
 
 See below for [Usage Scenarios](Usage_Scenarios)。
 
-1. [SmsForwarder](Usage-Scenarios#SmsForwarder)
-2. [Qinglong](Usage-Scenarios#Qinglong)
-3. [Quicker](Usage-Scenarios#Quicker)
+1. [SmsForwarder](Usage_Scenarios#SmsForwarder)
+2. [Qinglong](Usage_Scenarios#Qinglong)
+3. [Quicker](Usage_Scenarios#Quicker)
 
