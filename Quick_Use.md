@@ -13,7 +13,7 @@ NotifyMe supports sending messages by POST requests.
 {
     "data": {
         "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-        "ttl": 60,
+        "ttl": 86400,
         "priority": "normal",
         "data": {
             "title": "Test",

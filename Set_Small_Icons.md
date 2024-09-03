@@ -24,7 +24,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
   {
       "data": {
           "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
-          "ttl": 60,
+          "ttl": 86400,
           "priority": "normal",
           "data": {
               "title": "NotifyMe！",
@@ -94,7 +94,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 {
     "data": {
         "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
-        "ttl": 60,
+        "ttl": 86400,
         "priority": "normal",
         "data": {
             "title": "NotifyMe！",
@@ -126,7 +126,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 {
     "data": {
         "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
-        "ttl": 60,
+        "ttl": 86400,
         "priority": "normal",
         "data": {
             "title": "NotifyMe！",
@@ -176,7 +176,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 {
     "data": {
         "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
-        "ttl": 60,
+        "ttl": 86400,
         "priority": "normal",
         "data": {
             "title": "NotifyMe！",
@@ -264,7 +264,7 @@ The JSON object has four keys(`bitmap` , `color` ,  `name`，and `contributor`).
 {
     "data": {
         "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
-        "ttl": 60,
+        "ttl": 86400,
         "priority": "normal",
         "data": {
             "title": "NotifyMe！",
