@@ -208,7 +208,7 @@ The small icon is controlled by the value `iconType` and `smallIcon` , which sup
 
   Batch import icons via `Profiles/Small Icons/Top Menu/Import Small Icons`. You can copy the URL `https://raw.githubusercontent.com/fankes/AndroidNotifyIconAdapt/main/APP/NotifyIconsSupportConfig.json` into the textfield, click `Ok` to use it, or download the file and import it via `From File`.
   
-  Refer to [Import with the Sample File](####Import_with_the_Sample_File) for specific invocation methods.
+  Refer to [Import with the Sample File](#Import-with-the-Sample-File) for specific invocation methods.
 
 > [!IMPORTANT]
 >

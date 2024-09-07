@@ -207,7 +207,7 @@
 
   通过`配置/小图标/顶部菜单/导入小图标`批量导入图标，可将网址 `https://raw.githubusercontent.com/fankes/AndroidNotifyIconAdapt/main/APP/NotifyIconsSupportConfig.json` 复制至文本栏，点击`确定`使用；或下载文件，通过`选择文件`导入。
   
-  具体调用方法参见[使用示例文件](####使用示例文件)。
+  具体调用方法参见[使用示例文件](#使用示例文件)。
 
 > [!IMPORTANT]
 >
