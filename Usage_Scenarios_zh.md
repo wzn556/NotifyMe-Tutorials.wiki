@@ -96,6 +96,12 @@ Github：https://github.com/whyour/qinglong
 
 
 
+# Serv00/Ct8登录
+
+- github：https://github.com/wzn556/serv00-login-notifyme
+
+
+
 # Quicker
 
 - Quicker下载地址：https://getquicker.net/  

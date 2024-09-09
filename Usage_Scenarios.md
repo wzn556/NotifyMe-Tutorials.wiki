@@ -89,7 +89,9 @@ Github：https://github.com/whyour/qinglong
 
 ![en_qinglong](./assets/usage_scenarios/en_qinglong.png)
 
+# Serv00/Ct8 Login
 
+- github: https://github.com/wzn556/serv00-login-notifyme
 
 # Quicker
 
