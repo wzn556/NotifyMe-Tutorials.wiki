@@ -1,11 +1,13 @@
 # 通过http请求POST发送消息
 - 地址
-  - 网址1：`https://send.notifyme-f7507.521933.xyz`
-  - 网址2：`https://send1.notifyme-f7507.521933.xyz`
-    - 发送http请求时，使用`网址1`或`网址2`均可，但建议优先使用`网址1`。
-    - 使用`网址1`可以获得**更低的延迟**、**减少可能发生的错误**并**降低数据泄露的可能性**。
-    - `网址2`更适合在无法访问`网址1`的情况下使用。
+
+  - 网址：`https://send-notifyme.521933.xyz`
+  - > [!IMPORTANT]
+    >
+    > 原网址 `https://send.notifyme-f7507.521933.xyz`、`https://send1.notifyme-f7507.521933.xyz` 不在更新支持，请尽快更更换至新网址。
+
 - 请求头：`Content-Type:application/json`
+
 - JSON：
 ```JSON
 {
@@ -13,6 +15,7 @@
         "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
         "ttl": 86400,
         "priority": "normal",
+        "pushType": "FCM_Push",
         "data": {
             "title": "NotifyMe！",
             "body": "This is a test message!",
@@ -27,7 +30,8 @@
             "invisible":false,
             "actionType":"0",
             "action":"",
-            "channel":"quicker_channel"
+            "channel":"quicker_channel",
+            "record":true
         }
     }
 }
@@ -38,8 +42,13 @@
 - `priority`：消息优先级。可以取`normal`和`high`。
   - `normal`：应用在前台运行时，消息会被立即传递。当应用在后台运行时，消息传递可能会延迟。
   - `high`：即使设备处于低电耗模式，FCM 也会立即尝试传递消息。  
-- `title`：消息标题。  
-- `body`：消息内容。  
+- `pushType`：推送类型，应与`App/设置`中的推送类型对应一致。目前支持的键值有：
+  - `FCM_Push`：Google推送；
+  - `HMS_Push`：[华为推送](Other_Push_Type_zh#华为推送)；
+  - `OPPO_Push`：[OPPO推送](Other_Push_Type_zh#OPPO推送)；
+  - `Mz_Push`：[魅族推送](Other_Push_Type_zh#魅族推送)。 
+- `title`：消息标题。
+- `body`：消息内容。
 - `group`：消息分组。对消息进行分组，便于查找消息，可自由设置。  
 - `bigText`：消息是否为大文本。适合消息内容较多，且用户需在状态栏查看所有通知内容的场景。建议在短信转发时设置为`true`。  
 - `iconType`与`smallIcon`：消息小图标，具体见[设置小图标](Set_Small_Icons_zh)。  
@@ -47,9 +56,10 @@
 - `id`：通知的id，新通知会在状态栏覆盖相同的`id`的旧通知，取值为`[1,+∞)`。也可取值为`0`，表示App自动设置通知`id`，此时任何通知都不会覆盖。  
 - `encryption`：是否进行加密。加密方法为`AES/CBC/PKCS5Padding`，加密内容为`title`和`body`。加密时请使用`App/设置`中的`AesKey`，初始化向量`iv`可自行设置，填入`iv`项中即可。  
 - `iv`：AES加密的初始化向量，长度为`16`字节，用于App解密数据。  
-- `invisible`：通知是否可见，设置为true时，将不会显示通知的`title`和`body`（仅在app内可见）。  
-- `actionType`与`action`：通知点击动作。具体见[通知点击动作设置]()。  
+- `invisible`：通知是否可见，设置为`true`时，将不会显示通知的`title`和`body`（仅在app内可见）。  
+- `actionType`与`action`：通知点击动作。具体见[通知点击动作设置](Notification_Click_Action_zh)。  
 - `channel`：通知通道，取值为用户自定义的通道名称。未设置或取值不存在时，将使用默认通道。  
+- `record`：是否记录记录消息，默认为`true`。设置为`false`时，将不会记录该条消息，即在`App/消息`界面不会显示该条消息。 
 
 # 其他
 

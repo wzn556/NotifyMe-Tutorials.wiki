@@ -18,3 +18,12 @@
 
 ## [Notification Click Action](Notification_Click_Action) | [通知点击动作](Notification_Click_Action_zh)
 
+## [Other Push Type]() | [其他推送类型](Other_Push_Type_zh)
+
+- ### [HuaweiPush]() | [华为推送](Other_Push_Type_zh#华为推送)
+
+- ### [OPPOPush]() | [OPPO推送](Other_Push_Type_zh#OPPO推送)
+
+- ### [MeizuPush]() | [魅族推送](Other_Push_Type_zh#魅族推送)
+
+- ### [OtherPush]() | [其他推送](Other_Push_Type_zh#其他推送)

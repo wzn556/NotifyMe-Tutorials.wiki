@@ -3,9 +3,7 @@ NotifyMe supports sending messages by POST requests.
 # How to Use
 
 - HTTP
-  - URL1：`https://send.notifyme-f7507.521933.xyz`
-  - URL2：`https://send1.notifyme-f7507.521933.xyz`
-    - Give priority to URL1. When URL1 is not available, choose URL2.
+  - URL：`https://send-notifyme.521933.xyz`
 - Headers: `Content-Type:application/json`
 - JSON:
 

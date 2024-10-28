@@ -1,12 +1,8 @@
 # Send message in the form of JSON through HTTP request POST
-- HTTP：
-  - URL1：`https://send.notifyme-f7507.521933.xyz`
-  - URL2：`https://send1.notifyme-f7507.521933.xyz`
-    - When sending http request, use either `URL1` or `URL2`, in which `URL1` is preferred.
-    - Using `URL1` allows you to achieve **lower latency**, **reduce errors**, and **reduce the likelihood of data breaches**.
-    - `URL2` is another choice when you can't access `URL1`.
-- Headers：`Content-Type:application/json`  
-- JSON：  
+- HTTP:
+  - URL: `https://send-notifyme.521933.xyz`
+- Headers: `Content-Type:application/json` 
+- JSON: 
 ```JSON
 {
     "data": {

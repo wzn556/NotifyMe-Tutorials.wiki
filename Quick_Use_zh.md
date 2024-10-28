@@ -3,9 +3,7 @@ NotifyMe支持使用POST请求发送消息。
 # 使用方法
 
 - 地址
-  - 网址1：`https://send.notifyme-f7507.521933.xyz`
-  - 网址2：`https://send1.notifyme-f7507.521933.xyz`
-    - 优先使用网址1，网址1不可使用时，选用网址2。
+  - 网址：`https://send-notifyme.521933.xyz`
 - 请求头：`Content-Type:application/json`
 - JSON：
 
@@ -49,4 +47,5 @@ NotifyMe支持使用POST请求发送消息。
 
 # 其他
 
-Notify支持设置通知小图标、大图标、铃声、分组等高级操作，具体参见[进阶使用](Advanced_Use_zh)。
+- Notify支持设置通知小图标、大图标、铃声、分组等高级操作，具体参见[进阶使用](Advanced_Use_zh)。
+- 使用华为推送、OPPO推送等其他推送，请参考[其他推送类型](Other_Push_Type_zh)。

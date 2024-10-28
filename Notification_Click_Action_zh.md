@@ -2,9 +2,9 @@
 
 通知点击动作通过`actionType`和`action`两个键值进行控制，支持以下几种使用方式：
 
-| actionType |              0               |             1              |              2               |                  3                   |
-| :--------: | :--------------------------: | :------------------------: | :--------------------------: | :----------------------------------: |
-|   action   | [打开NotifyMe](打开NotifyMe) | [根据URI启动](根据URI启动) | [根据包名启动](根据包名启动) | [根据Activity启动](根据Activity启动) |
+| actionType |              0               |             1              |              2               |                  3                   | 4                                        |
+| :--------: | :--------------------------: | :------------------------: | :--------------------------: | :----------------------------------: | ---------------------------------------- |
+|   action   | [打开NotifyMe](打开NotifyMe) | [根据URI启动](根据URI启动) | [根据包名启动](根据包名启动) | [根据Activity启动](根据Activity启动) | [消息内容写入剪贴板](消息内容写入剪贴板) |
 
 
 
@@ -168,4 +168,36 @@
       }
   }
   ```
+
+# 消息内容写入剪贴板
+
+当`actionType`为`4`时，设备收到通知时会将通知内容（即`body`）自动写入剪贴板。`action`无需设置。
+
+## 示例
+
+```json
+{
+    "data": {
+        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "ttl": 86400,
+        "priority": "normal",
+        "data": {
+            "title": "NotifyMe！",
+            "body": "This is a test message!",
+            "group": "Messages",
+            "bigText": false,
+            "iconType": 0,
+            "smallIcon":"smallIcon_0",
+            "largeIcon":"largeIcon_0",
+            "id":"0",
+            "encryption":false,
+            "iv":"UkAjUPykxX1Eu4h7",
+            "invisible":false,
+            "actionType":"4",
+            "action":"",
+            "channel":"quicker_channel"
+        }
+    }
+}
+```
 
