@@ -1,10 +1,10 @@
-# NotifyMe（3.4.5）
+# NotifyMe（4.2.1）
 
 ## Abstract | 概述
 
-NotifyMe is a app that can recevied notifications based on FCM on your android devices.  
+NotifyMe is a app that can recevied notifications based on system-level push (FCM, HMS Push, OPPO Push, Meizu Push, etc.) on your android devices.  
 
-NotifyMe是一个安卓App，通过此App你可以向你的安卓设备发送通知。
+NotifyMe是一个安卓App，通过此App你可以基于系统级推送通道（FCM、华为推送、OPPO推送、魅族推送等）向你的安卓设备发送通知。
 * To receive messages on Android devices, the usage scenarios include:
   * Notification forwarding;
   * Message push for iot devices or servers;

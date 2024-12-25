@@ -1,6 +1,7 @@
 # 华为推送
 
 - 使用时将`pushType`设置为`HMS_Push`，华为推送支持所有的键值对，具体如下示例。
+- 非华为/荣耀设备（即非EMUI或HarmonyOS）需下载HMS Core，并授予HMS Core关联启动权限；此外，将HMS Core设置为允许应用后台运行，并关闭电池优化，打开自启动权限。（无需使用HMS Push模块。但如果其他应用有HMS Push需求，导致需通过LSPatch对HMS Core进行优化，则必须对NotifyMe也进行优化。若使用LSPosed无须在作用域勾选NotifyMe。）
 - 每个键值对的具体含义见[进阶使用](Advanced_Use_zh)。
 
 ## 示例
@@ -27,7 +28,7 @@
             "actionType":"0",
             "action":"",
             "channel":"quicker_channel",
-            "record":true
+            "record":1
         }
     }
 }
@@ -68,7 +69,7 @@
             "body": "This is a test message!",
             "group": "Messages",
             "bigText": false,
-            "record":true
+            "record":1
         }
     }
 }
@@ -95,7 +96,7 @@
             "body": "This is a test message!",
             "group": "Messages",
             "bigText": false,
-            "record":true
+            "record":1
         }
     }
 }
