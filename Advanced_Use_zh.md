@@ -20,6 +20,7 @@
             "title": "NotifyMe！",
             "body": "This is a test message!",
             "group": "Messages",
+            "subgroup": "10086",
             "bigText": false,
             "iconType": 0,
             "smallIcon":"smallIcon_0",
@@ -50,6 +51,7 @@
 - `title`：消息标题。
 - `body`：消息内容。
 - `group`：消息分组。对消息进行分组，便于查找消息，可自由设置。  
+- `subgroup`：消息二级分组。在`group`的基础上再次分组。  
 - `bigText`：消息是否为大文本。适合消息内容较多，且用户需在状态栏查看所有通知内容的场景。建议在短信转发时设置为`true`。  
 - `iconType`与`smallIcon`：消息小图标，具体见[设置小图标](Set_Small_Icons_zh)。  
 - `largeIcon`：设置用户自定义的大图标，取值为用户创建图标时设定的名称。未设置或值不存在时通知无大图标。  

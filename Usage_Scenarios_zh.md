@@ -6,7 +6,7 @@ Github：https://github.com/pppscn/SmsForwarder
 
 - 请求方式：`POST`
 
-- Webhook Server：`https://send.notifyme-f7507.521933.xyz`
+- Webhook Server：`https://send-notifyme.521933.xyz`
 
 - 将下文消息模板（根据[短信转发](##短信转发)或[应用通知转发](#应用通知转发)选择具体消息模板）中`to`后引号内的内容，替换为NotifyMe中复制的token（NotifyMe-设置/分享Token）。
 
@@ -80,7 +80,7 @@ Github：https://github.com/whyour/qinglong
 
 - webhookContentType：选择`application/json`
 
-- webhookUrl：`https://send.notifyme-f7507.521933.xyz`
+- webhookUrl：`https://send-notifyme.521933.xyz`
 
 - webhookBody：
 
@@ -96,13 +96,14 @@ Github：https://github.com/whyour/qinglong
 
 
 
-# Serv00/Ct8登录
-
-- github：https://github.com/wzn556/serv00-login-notifyme
-
-
-
 # Quicker
 
-- Quicker下载地址：https://getquicker.net/  
-- Quicker动作地址：https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
+Quicker下载地址：https://getquicker.net/  
+
+## 通知测试
+
+- 动作地址：https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
+
+## 剪贴板共享
+
+- 动作地址：https://getquicker.net/Sharedaction?code=896e2174-4aef-4ad2-55e5-08dd62568c20  

@@ -12,8 +12,6 @@
 
 - ### [Quicker](Usage_Scenarios#Quicker) | [Quicker](Usage_Scenarios_zh#Quicker)
 
-- ### [Serv00/Ct8 Login](Usage_Scenarios#Serv00Ct8-Login) | [Serv00/Ct8登录](Usage_Scenarios_zh#Serv00Ct8登录)
-
 ## [Set Small Icons](Set_Small_Icons) | [设置小图标](Set_Small_Icons_zh)
 
 ## [Notification Click Action](Notification_Click_Action) | [通知点击动作](Notification_Click_Action_zh)
@@ -27,3 +25,5 @@
 - ### [Meizu Push]() | [魅族推送](Other_Push_Type_zh#魅族推送)
 
 - ### [Other Push]() | [其他推送](Other_Push_Type_zh#其他推送)
+
+## [疑难解答](Question_and_Answer_zh)

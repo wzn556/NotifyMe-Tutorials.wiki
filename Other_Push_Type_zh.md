@@ -17,6 +17,7 @@
             "title": "NotifyMe！",
             "body": "This is a test message!",
             "group": "Messages",
+            "subgroup": "10086",
             "bigText": false,
             "iconType": 0,
             "smallIcon":"smallIcon_0",
@@ -68,6 +69,7 @@
             "title": "NotifyMe！",
             "body": "This is a test message!",
             "group": "Messages",
+            "subgroup": "10086",
             "bigText": false,
             "record":1
         }
@@ -95,6 +97,7 @@
             "title": "NotifyMe！",
             "body": "This is a test message!",
             "group": "Messages",
+            "subgroup": "10086",
             "bigText": false,
             "record":1
         }
