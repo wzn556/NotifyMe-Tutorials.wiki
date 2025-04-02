@@ -1,4 +1,6 @@
-# 短信转发器  
+# 应用场景
+
+## 短信转发器  
 
 Github：https://github.com/pppscn/SmsForwarder  
 
@@ -6,13 +8,13 @@ Github：https://github.com/pppscn/SmsForwarder
 
 - 请求方式：`POST`
 
-- Webhook Server：`https://send-notifyme.521933.xyz`
+- Webhook Server：`https://notifyme-server.521933.xyz`
 
-- 将下文消息模板（根据[短信转发](##短信转发)或[应用通知转发](#应用通知转发)选择具体消息模板）中`to`后引号内的内容，替换为NotifyMe中复制的token（NotifyMe-设置/分享Token）。
+- 将下文消息模板（根据[短信转发](##短信转发)或[应用通知转发](#应用通知转发)选择具体消息模板）中`uuid`后引号内的内容，替换为NotifyMe中复制的UUID（NotifyMe-设置/分享UUID）。
 
 - 消息模板中各项的定义及设置小图标、通知点击动作等[进阶使用](Advanced_Use_zh)参见[JSON数据说明](Advanced_Use_zh#JSON数据说明)。
 
-## 短信转发 
+### 短信转发 
 
 
 - 消息模板
@@ -20,7 +22,7 @@ Github：https://github.com/pppscn/SmsForwarder
   ```json
   {
       "data": {
-          "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
+          "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
           "ttl": 86400,
           "priority": "normal",
           "data": {
@@ -39,7 +41,7 @@ Github：https://github.com/pppscn/SmsForwarder
 
   
 
-## 应用通知转发
+### 应用通知转发
 
 - 导入应用图标。具体参见[使用”Android 通知图标规范适配计划“图标库](Set_Small_Icons_zh#使用Android-通知图标规范适配计划图标库)。
 
@@ -48,7 +50,7 @@ Github：https://github.com/pppscn/SmsForwarder
   ```json
   {
       "data": {
-          "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
+          "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
           "ttl": 86400,
           "priority": "normal",
           "data": {
@@ -68,7 +70,7 @@ Github：https://github.com/pppscn/SmsForwarder
 
 
 
-# 青龙
+## 青龙
 
 Github：https://github.com/whyour/qinglong
 
@@ -80,14 +82,14 @@ Github：https://github.com/whyour/qinglong
 
 - webhookContentType：选择`application/json`
 
-- webhookUrl：`https://send-notifyme.521933.xyz`
+- webhookUrl：`https://notifyme-server.521933.xyz`
 
 - webhookBody：
 
-  将`to`后面引号内的内容替换为NotifyMe中复制的token（NotifyMe-设置/分享Token）。
+  将`uuid`后面引号内的内容替换为NotifyMe中复制的UUID（NotifyMe-设置/分享UUID）。
   
   ```json
-  data:{"data":{"body":"$content","group":"青龙","title":"$title"},"priority":"normal","to":"dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr","ttl":86400}
+  data:{"data":{"body":"$content","group":"青龙","title":"$title"},"priority":"normal","to":"CWYMVYWQHoPGXEkh9yP5Nd","ttl":86400}
   ```
 
 - webhookBody中各项的定义及设置小图标、通知点击动作等[进阶使用](Advanced_Use_zh)参见[JSON数据说明](Advanced_Use_zh#JSON数据说明)。
@@ -96,14 +98,14 @@ Github：https://github.com/whyour/qinglong
 
 
 
-# Quicker
+## Quicker
 
 Quicker下载地址：https://getquicker.net/  
 
-## 通知测试
+### 通知测试
 
 - 动作地址：https://getquicker.net/Sharedaction?code=a709b6bc-ca19-4a07-89ca-08dc547a3ff5  
 
-## 剪贴板共享
+### 剪贴板共享
 
 - 动作地址：https://getquicker.net/Sharedaction?code=896e2174-4aef-4ad2-55e5-08dd62568c20  

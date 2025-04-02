@@ -1,51 +1,32 @@
-NotifyMe支持使用POST请求发送消息。
+# 快速使用
 
-# 使用方法
+- 通过访问url快速发送消息：
+`https://notifyme-server.521933.xyz/?uuid=填入自己的UUID&title=填入消息的标题&body=填入消息的内容&group=填入消息的分组&bigText=false`
+- 共五组键值：`uuid`、`title`、`body`、`group`、`bigText`，不需要的键值可以不填。bigText默认为false，其他默认为空。
 
-- 地址
-  - 网址：`https://send-notifyme.521933.xyz`
-- 请求头：`Content-Type:application/json`
-- JSON：
 
-```json
-{
-    "data": {
-        "to": "dEHbLerlTyy_U_W1VDbPRv:APA91bGmZH9G70laPXXyjHoOKaWj1m_IcdP46dtkWYTQ6G7VhMZajV2v-AYE-5kzcN_tez3oBGJ_suqJFXNJDyTjK0VbjutvuLk4oVWhRvnvvkgzPOwhoPCBfzdQ2EKGnmXeG-7wlHcr",
-        "ttl": 86400,
-        "priority": "normal",
-        "data": {
-            "title": "Test",
-            "body": "This is a test message"
-        }
-    }
-}
-```
+## 示例
 
-- 使用时将`to`设置为NotifyMe`设置/分享Token`获得的token值，`title`与`body`分别对应消息的标题和内容，具体见下图。
+  `https://notifyme-server.521933.xyz/?uuid=CWYMVYWQHoPGXEkh9yP5Nd&title=你好！&body=这是一条来自NotifyMe的消息！&group=test&bigText=false`
 
-> [!WARNING]
->
-> 请确保`刷新Token`处不为`null`，如果始终无法获取token，请确保设备网络能够正常访问www.google.com（仅获取token需要），如果设置了AdGuard等拦截器，需暂时关闭，使NotifyMe能够正常获取token。
-
-![token](./assets/quick_use/token.png)![notify_view](./assets/quick_use/notify_view.png)
-
-# 示例
-
-以[在线POST工具](https://getman.cn/)为例进行示范。(Windows设备可以使用[Postman](https://www.postman.com/)，安卓设备可以使用[Api Tester](https://play.google.com/store/apps/details?id=apitester.org))
-
-![web_test_1](./assets/quick_use/web_test_1.png)
-
-![web_test_2](./assets/quick_use/web_test_2.png)
-
-点击图示`√`后，发送消息成功会返回`Response`如下：
+- 发送消息后，响应如下：
 
 ```json
 {
-    "result": "projects/notifyme-f7507/messages/0:1723036740251663%7f1486f7f9fd7ecd"
+  "isSuccess": true,
+  "result": {
+    "name": "projects/notifyme-f7507/messages/0:1743608287746841%7f1486f7f9fd7ecd"
+  }
 }
 ```
 
-# 其他
+- 发送成功时`isSuccess`为`true`，若为`false`表示发送失败。
+- 成功时的通知栏内的消息如下：
 
-- Notify支持设置通知小图标、大图标、铃声、分组等高级操作，具体参见[进阶使用](Advanced_Use_zh)。
-- 使用华为推送、OPPO推送等其他推送，请参考[其他推送类型](Other_Push_Type_zh)。
+![notify_view](./assets/quick_use/notify_view.png)
+
+
+
+## 其他
+
+- Notify支持设置通知小图标、大图标、铃声、二级分组、通知点击动作等高级操作，具体参见[进阶使用](Advanced_Use_zh)。

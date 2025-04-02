@@ -1,4 +1,6 @@
-# 小图标概述
+# 设置小图标
+
+## 小图标概述
 
 小图标指图中1处指向的图标：
 
@@ -14,8 +16,6 @@
 
 
 
-# 小图标具体设置
-
 ## 使用内置图标
 
 - 发送消息时，将`iconType`设置为`0~5`任意一键值，`smallIcon`无需设置。示例如下：
@@ -23,7 +23,7 @@
   ```json
   {
       "data": {
-          "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+          "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
           "ttl": 86400,
           "priority": "normal",
           "data": {
@@ -92,7 +92,7 @@
 ```json
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
         "data": {
@@ -124,7 +124,7 @@
 ```json
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
         "data": {
@@ -174,7 +174,7 @@
 ```json
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
         "data": {
@@ -265,7 +265,7 @@
 ```json
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
         "data": {

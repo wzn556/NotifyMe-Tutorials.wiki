@@ -1,10 +1,15 @@
-# 通过http请求POST发送消息
+# 进阶使用
+
+## 通过http请求POST发送消息
+
 - 地址
 
-  - 网址：`https://send-notifyme.521933.xyz`
+  - 网址：`https://notifyme-server.521933.xyz`
   - > [!IMPORTANT]
     >
-    > 原网址 `https://send.notifyme-f7507.521933.xyz`、`https://send1.notifyme-f7507.521933.xyz` 不在更新支持，请尽快更更换至新网址。
+    > 原网址url1：`https://send-notifyme.521933.xyz`、url2：`https://send.notifyme-f7507.521933.xyz/`、url3：`https://send1.notifyme-f7507.521933.xyz` 仍可使用，但不再更新功能，建议尽快更换至新网址。
+    >
+    > 不支持的新功能包括：url1不支持uuid发送，OPPO推送和魅族推送的消息无法被app记录（4.3.1及之前的版本仍可记录）；url2、url3不支持uuid发送，且不支持除FCM以外的其他推送。
 
 - 请求头：`Content-Type:application/json`
 
@@ -12,10 +17,9 @@
 ```JSON
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
-        "pushType": "FCM_Push",
         "data": {
             "title": "NotifyMe！",
             "body": "This is a test message!",
@@ -37,7 +41,7 @@
     }
 }
 ```
-## JSON数据说明  
+### JSON数据说明  
 - `to`：接收消息的设备token。  
 - `ttl`：如果设备离线，消息应在 FCM 存储中保留多长时间（以秒为单位）。支持的最长时间为`2419200`( 4 周)，如果不设置，则默认值为 4 周。如果要立即发送消息，不在服务器上进行保存，请将其设置为 `0`。  
 - `priority`：消息优先级。可以取`normal`和`high`。
@@ -61,9 +65,12 @@
 - `invisible`：通知是否可见，设置为`true`时，将不会显示通知的`title`和`body`（仅在app内可见）。  
 - `actionType`与`action`：通知点击动作。具体见[通知点击动作设置](Notification_Click_Action_zh)。  
 - `channel`：通知通道，取值为用户自定义的通道名称。未设置或取值不存在时，将使用默认通道。  
-- `record`：是否记录记录消息，默认为`1`。设置为`0`时，将不会记录该条消息，即在`App/消息`界面不会显示该条消息。设置为`负值`时，消息将在app内保存该天数后删除，例如`-1`表示，消息将在1天后删除，起算时间为消息发送时间。 
+- `record`：是否记录记录消息，默认为`1`。
+  - 设置为`0`时，将不会记录该条消息，即在`App/消息`界面不会显示该条消息。设置为`负值`时，消息将在app内保存该天数后删除，例如`-1`表示，消息将在1天后删除，起算时间为消息发送时间。 
+  - 若有0.1的小数点位（如`1.1`、`-1.1`），表示app接收到消息时默认为已读，小数点位不会影响保存天数的计算，例如`-1.1`仍表示1天后删除。
 
-# 其他
+
+## 其他
 
 具体使用见以下[应用场景](Usage_Scenarios_zh)。
 

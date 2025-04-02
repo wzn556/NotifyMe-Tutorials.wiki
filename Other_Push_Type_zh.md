@@ -1,18 +1,19 @@
-# 华为推送
+# 其他推送类型
 
-- 使用时将`pushType`设置为`HMS_Push`，华为推送支持所有的键值对，具体如下示例。
+## 华为推送
+
+- 在设置中将`推送类型`设置为`HMS推送(华为)`，华为推送支持所有的键值对，具体如下示例。
 - 非华为/荣耀设备（即非EMUI或HarmonyOS）需下载HMS Core，并授予HMS Core关联启动权限；此外，将HMS Core设置为允许应用后台运行，并关闭电池优化，打开自启动权限。（无需使用HMS Push模块。但如果其他应用有HMS Push需求，导致需通过LSPatch对HMS Core进行优化，则必须对NotifyMe也进行优化。若使用LSPosed无须在作用域勾选NotifyMe。）
 - 每个键值对的具体含义见[进阶使用](Advanced_Use_zh)。
 
-## 示例
+### 示例
 
 ```json
 {
     "data": {
-        "to": "d-NnQPgQTYGF_JhRK6iFiB:APA91bET0S07sI1bOYBQ7FrWMBcQ53SyxnwO-ODXP19mDzku4ZijawFSQFT_LZ5cUqKPjDbd61-UBzzNiiiz_vkkYoK6jnu-zWU2qo1mDKYdy2wnjsZ99g_9j-vZ-5sm2QwNDWYAF_vh",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
         "priority": "normal",
-        "pushType": "HMS_Push",
         "data": {
             "title": "NotifyMe！",
             "body": "This is a test message!",
@@ -37,13 +38,13 @@
 
 
 
-# OPPO推送
+## OPPO推送
 
-- OPPO推送仅支持有限的键值对，具体如下示例。
+- 在设置中将`推送类型`设置为`OPPO推送`，OPPO推送仅支持有限的键值对，具体如下示例。
 
 - 每个键值对的具体含义见[进阶使用](Advanced_Use_zh)。
 
-- 由于OPPO推送服务自身的限制，以及尽可能的降低功耗，目前消息界面需手动刷新消息。
+- 由于OPPO推送服务自身的限制，以及尽可能的降低功耗，目前消息界面需手动刷新消息（在app冷启动时会自动同步一次消息）。
 
 - OPPO推送分为国内推送和海外推送，根据设备自动识别。由于没有国内企业开发者账号，国内推送目前每天仅支持两条消息，海外推送则无限制。
 
@@ -57,14 +58,13 @@
 
   - 其他设备为海外设备。
 
-## 示例
+### 示例
 
 ```json
 {
     "data": {
-        "to": "OnePlus_CN_aee3e01c456cb68ba534f0d8b09341af",
+        "uuid": "CWYMVYWQHoPGXEkh9yP5Nd",
         "ttl": 86400,
-        "pushType": "OPPO_Push",
         "data": {
             "title": "NotifyMe！",
             "body": "This is a test message!",
@@ -79,13 +79,13 @@
 
 
 
-# 魅族推送
+## 魅族推送
 
-- 魅族推送仅支持有限的键值对，具体如下示例。
+- 在设置中将`推送类型`设置为`魅族推送`，魅族推送仅支持有限的键值对，具体如下示例。
 - 每个键值对的具体含义见[进阶使用](Advanced_Use_zh)。
 - 由于魅族推送自身限制，`group`键值对目前仅支持应用内分类（`App/消息`界面），无法在通知栏中反映。
 
-## 示例
+### 示例
 
 ```json
 {
@@ -107,7 +107,7 @@
 
 
 
-# 其他推送
+## 其他推送
 
 - 如果您有国内企业开发者账号，或者有资格申请企业开发者账号（具有国内营业执照），且有意愿帮助完善NotifyMe，支持其他系统级推送（包括但不限于小米推送、VIVO推送、荣耀推送，OPPO推送国内部分等），可与开发者联系。联系方式：
   - QQ：2263199778
