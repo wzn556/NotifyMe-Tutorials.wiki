@@ -7,6 +7,8 @@
   - 网址：`https://notifyme-server.521933.xyz`
   - > [!IMPORTANT]
     >
+    > `https://notifyme-server.521933.xyz`不再支持`token`+`pushType`的发送形式，请使用`uuid`发送消息。
+    >
     > 原网址url1：`https://send-notifyme.521933.xyz`、url2：`https://send.notifyme-f7507.521933.xyz/`、url3：`https://send1.notifyme-f7507.521933.xyz` 仍可使用，但不再更新功能，建议尽快更换至新网址。
     >
     > 不支持的新功能包括：url1不支持uuid发送，OPPO推送和魅族推送的消息无法被app记录（4.3.1及之前的版本仍可记录）；url2、url3不支持uuid发送，且不支持除FCM以外的其他推送。
